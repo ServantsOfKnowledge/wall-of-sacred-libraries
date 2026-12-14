@@ -96,7 +96,7 @@ def kind_of(text, kinds, other):
 
 def rows_for(c, borrowed, via='wdt:P276|wdt:P159|wdt:P131'):
     """Instances of class c: with their own point, or (borrowed) the point of where they are located or headquartered."""
-    where = '?a wdt:P625 ?coord .' if not borrowed else 'FILTER NOT EXISTS { ?a wdt:P625 [] } ?a {via} ?p . ?p wdt:P625 ?coord .'
+    where = '?a wdt:P625 ?coord .' if not borrowed else f'FILTER NOT EXISTS {{ ?a wdt:P625 [] }} ?a {via} ?p . ?p wdt:P625 ?coord .'
     return sparql(f'''SELECT ?a ?aLabel ?coord ?countryLabel (COUNT(?parent) AS ?parents) WHERE {{ ?a wdt:P31 wd:{c} . {where}
       FILTER NOT EXISTS {{ ?a wdt:P576|wdt:P3999 [] }} OPTIONAL {{ ?a wdt:P17 ?country }} OPTIONAL {{ ?a wdt:P749|wdt:P127 ?parent }}
       SERVICE wikibase:label {{ bd:serviceParam wikibase:language "{LANGS}". }} }} GROUP BY ?a ?aLabel ?coord ?countryLabel LIMIT 40000''', tries=3 if borrowed else 6)
