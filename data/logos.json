@@ -1,1 +1,10 @@
-{}
+{
+"melk": {
+"from": "https://www.stiftmelk.at/_assets/1c4c3604aed11b3dc72276e034caf86d/Images/Favicons/favicon.ico?1796137124",
+"src": "assets/logos/melk.ico"
+},
+"rkmic": {
+"from": "https://icons.duckduckgo.com/ip3/www.rmic.org.ico",
+"src": "assets/logos/rkmic.ico"
+}
+}
