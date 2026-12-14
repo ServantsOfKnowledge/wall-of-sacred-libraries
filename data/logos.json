@@ -1,10 +1,38 @@
 {
+"azhar": {
+"from": "https://icons.duckduckgo.com/ip3/azhar.eg.ico",
+"src": "assets/logos/azhar.ico"
+},
+"ets-haim": {
+"from": "http://etshaimmanuscripts.nl/wp-content/uploads/2000/01/cropped-EH_49_B_03-180x180.jpg",
+"src": "assets/logos/ets-haim.jpg"
+},
+"marsh": {
+"from": "https://marshlibrary.ie/wp-content/uploads/2023/01/cropped-Marshs_Favicon-180x180.png",
+"src": "assets/logos/marsh.png"
+},
 "melk": {
 "from": "https://www.stiftmelk.at/_assets/1c4c3604aed11b3dc72276e034caf86d/Images/Favicons/favicon.ico?1796137124",
 "src": "assets/logos/melk.ico"
 },
+"montecassino": {
+"from": "https://abbaziamontecassino.it/wp-content/uploads/2021/07/Logo-Abazia-di-Montecassino-120px.png",
+"src": "assets/logos/montecassino.png"
+},
+"namdroling": {
+"from": "https://www.namdroling.net/favicon.ico",
+"src": "assets/logos/namdroling.ico"
+},
 "rkmic": {
 "from": "https://icons.duckduckgo.com/ip3/www.rmic.org.ico",
 "src": "assets/logos/rkmic.ico"
+},
+"sbma": {
+"from": "https://static.wixstatic.com/media/224541_ed1809af96b64db5a302fd0b7b3190fc%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/224541_ed1809af96b64db5a302fd0b7b3190fc%7Emv2.jpg",
+"src": "assets/logos/sbma.jpg"
+},
+"verona": {
+"from": "https://www.bibliotecacapitolare.it/favicon/apple-touch-icon.png?v=1.2",
+"src": "assets/logos/verona.png"
 }
 }
